@@ -1,0 +1,6 @@
+2026-12-03
+- `Dental_016` 초기 저장소 구조 설계 및 핵심 엔진 구현 완료 (`src/mesh_io.py`, `src/registration.py`, `src/metrics.py`, `src/report.py`, `src/cli.py`, `src/__init__.py`).
+- `mreymus/MeshComparisonTool` (MIT) 분석 결과를 바탕으로 5가지 한계(단방향 Hausdorff, 랜드마크 정합 후 중심점 강제 덮어쓰기, Unsigned 거리 전용, PLY-STL 페어링 고정, 3D Slicer GUI 종속)를 개선하여 순수 Python 헤드리스 엔진으로 재설계.
+- 합성 3D 치아형 메쉬 기반 단위 테스트(`tests/test_mesh_compare.py`) 작성 완료.
+- 다음 인계 사항:
+  - 실제 임상/연구용 `.stl`/`.ply` 쌍을 이용한 정합·히트맵 검증 및 향후 `Dental_CBCT_Reader` 서브모듈 연동.
